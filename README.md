@@ -45,4 +45,3 @@ Dashboard d'administration pour restaurants : gestion des réservations, carte, 
 
 
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
