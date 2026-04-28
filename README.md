@@ -41,6 +41,10 @@ Dashboard d'administration pour restaurants : gestion des réservations, carte, 
 - /settings/horaire -> Gestion des horaires généraux de l'établissement (plages d'ouvertures, plages réservables)
 - /settings/reservation -> Paramétrage des réservations de l'établissement (intervalle entre les créneaux, couverts max par créneaux, etc...), notifications par email à l'admin
 - /settings/plan-de-salle -> Paramétrage du plan de salle, création des différents espaces, durée d'occupation d'une table
+
+## Sécurité des clés API
+Les clés sont stockées hashées (SHA-256) en base de données. Seul le hash est persisté, la valeur brute n'existe pas sur le serveur.
+
   
 
 
